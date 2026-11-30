@@ -1,0 +1,11 @@
+Setting,Value,Notes
+Manager Email,YOUR+manager@gmail.com,Receives the same-day pending-task alert
+Leadership Email,YOUR+leadership@gmail.com,Receives escalations (comma-separate multiple addresses)
+Working Days,"Mon,Tue,Wed,Thu,Fri,Sat",Due dates falling on other days roll forward to the next working day
+Holidays,2026-12-25,"yyyy-MM-dd, comma-separated"
+Manager Alert Delay (min),30,Grace period after the due time before the manager is emailed (same day)
+Escalation Time,11:00,Leadership checkpoint: this time on the NEXT working day after the manager alert
+Dry Run,FALSE,TRUE = emails are only written to Alert_Log and not sent
+Simulated Now,,Leave BLANK for live mode. Set via Allo Ops > Set simulated time
+Ack Web App URL,,Optional: Web App URL for one-click Acknowledge links in manager emails
+Show Completed (days),3,How long completed items stay visible in employee tabs

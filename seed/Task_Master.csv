@@ -1,0 +1,5 @@
+Task ID,Task Name,Assigned To,Frequency (days),Proof Type,Due Time,First Due Date,Active,How to complete
+T01,Daily Operations Update,Employee A,1,Daily Update,11:00,2026-11-30,TRUE,Post the ops update in the WhatsApp group then paste the same text in your tab
+T02,Portal Task A,Employee B,7,Ticket ID,18:00,2026-11-30,TRUE,Complete task and update ticket on portal then enter Ticket ID in your tab
+T03,Portal Task B,Employee C,15,Ticket ID,18:00,2026-11-30,TRUE,Complete task and update ticket on portal then enter Ticket ID in your tab
+T04,Portal Task C,Employee D,30,Ticket ID,18:00,2026-11-30,TRUE,Complete task and update ticket on portal then enter Ticket ID in your tab

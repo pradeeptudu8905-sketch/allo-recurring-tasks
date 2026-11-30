@@ -1,0 +1,8 @@
+{
+  "name": "allo-recurring-task-tracker",
+  "version": "1.0.0",
+  "description": "Google Sheets + Apps Script recurring task tracker with manager alerts and leadership escalation",
+  "private": true,
+  "scripts": { "test": "node tests/harness.js" },
+  "license": "UNLICENSED"
+}
